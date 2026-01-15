@@ -1,0 +1,33 @@
+HELP.md
+/microservices-spring-boot-4-docker-kubernetes-umr/target/
+/microservices-spring-boot-4-docker-kubernetes-umr/.mvn/wrapper/maven-wrapper.jar
+!**/microservices-spring-boot-4-docker-kubernetes-umr/src/main/**/target/
+!**/microservices-spring-boot-4-docker-kubernetes-umr/src/test/**/target/
+
+### STS ###
+/microservices-spring-boot-4-docker-kubernetes-umr/.apt_generated
+/microservices-spring-boot-4-docker-kubernetes-umr/.classpath
+.factorypath
+/microservices-spring-boot-4-docker-kubernetes-umr/.project
+/microservices-spring-boot-4-docker-kubernetes-umr/.settings
+/microservices-spring-boot-4-docker-kubernetes-umr/.springBeans
+/microservices-spring-boot-4-docker-kubernetes-umr/.sts4-cache
+
+### IntelliJ IDEA ###
+/microservices-spring-boot-4-docker-kubernetes-umr/.idea
+/microservices-spring-boot-4-docker-kubernetes-umr/*.iws
+/microservices-spring-boot-4-docker-kubernetes-umr/*.iml
+/microservices-spring-boot-4-docker-kubernetes-umr/*.ipr
+
+### NetBeans ###
+/microservices-spring-boot-4-docker-kubernetes-umr/nbproject/private/
+/microservices-spring-boot-4-docker-kubernetes-umr/nbbuild/
+/microservices-spring-boot-4-docker-kubernetes-umr/dist/
+/microservices-spring-boot-4-docker-kubernetes-umr/nbdist/
+/microservices-spring-boot-4-docker-kubernetes-umr/.nb-gradle/
+/microservices-spring-boot-4-docker-kubernetes-umr/build/
+!**/microservices-spring-boot-4-docker-kubernetes-umr/src/main/**/build/
+!**/microservices-spring-boot-4-docker-kubernetes-umr/src/test/**/build/
+
+### VS Code ###
+.vscode/microservices-spring-boot-4-docker-kubernetes-umr/
